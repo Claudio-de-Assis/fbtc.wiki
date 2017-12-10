@@ -6,4 +6,7 @@ Welcome to the fbtc wiki!
 * input[type=checkbox] : chkXxxx
 * select : sltXxxx
 * button : btnAcao
+* Accordion : acdXxxx
+* * Collapse : clpXxxx
+
 Todo LABEL teve ter um for associado ao ID do seu elemento.
